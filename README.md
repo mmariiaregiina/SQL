@@ -5,10 +5,6 @@ FROM users
 GROUP BY acquisition_channel
 ```
 <img width="572" height="171" alt="image" src="https://github.com/user-attachments/assets/1b201467-cf2a-45d9-939b-fbef8cf186f2" />
-     product  amount_products  share
-0     annual               17    5.0
-1    monthly              246   81.0
-2  quarterly               40   13.0
 
 **SHARE OF COMPLEATED LESSONS OUT OF VIEVED LESSONS**
 ```
